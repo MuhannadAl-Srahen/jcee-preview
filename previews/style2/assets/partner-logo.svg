@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 64" fill="none">
+  <!-- Placeholder for a partner logo. Replace it with the partner's real logo. -->
+  <rect x="1" y="1" width="158" height="62" rx="12" fill="#f5f8fa" stroke="#d5e2ea" stroke-width="2" stroke-dasharray="6 6" />
+  <g stroke="#9bb2c2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="62" y="17" width="36" height="30" rx="5" />
+    <circle cx="73" cy="27" r="3.5" />
+    <path d="M98 40l-10-10-18 17" />
+  </g>
+</svg>

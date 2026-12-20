@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jubilee Center for Excellence in Education | Home (design preview, style 2)</title>
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="../assets/style2.css" />
+    <link rel="stylesheet" href="../../editor/editor.css" />
+  </head>
+  <body>
+    <!-- Icons used across the page -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor" /></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></g></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8h.01" /></g></symbol>
+      <symbol id="i-team" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="9" cy="8" r="3.2" /><path d="M3 19c.8-3.2 3.2-5 6-5s5.2 1.8 6 5" /><circle cx="17" cy="9" r="2.5" /><path d="M16.5 14c2.3.2 4 1.8 4.5 4.5" /></g></symbol>
+      <symbol id="i-board" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5" /><path d="M8 20l4-4 4 4M7 9h6M7 12h4" /></g></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2" /><path d="M9 4V2.8h6V4M9 13l2 2 4-4.5" /></g></symbol>
+      <symbol id="i-robot" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="11" rx="2.5" /><path d="M12 8V5.2M9.5 13h.01M14.5 13h.01M9.5 16.2h5M3 12v3M21 12v3" /><circle cx="12" cy="4" r="1.2" /></g></symbol>
+      <symbol id="i-car" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16v-2.5L5.5 9h9l4.5 4.5 2 .5V16" /><circle cx="7.5" cy="16.5" r="2" /><circle cx="16.5" cy="16.5" r="2" /><path d="M9.5 16.5h5" /></g></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z" /><path d="M6 11v5c3.5 2.5 8.5 2.5 12 0v-5M22 9v5" /></g></symbol>
+      <symbol id="i-flask" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5.2 9.2A2 2 0 0 0 6.5 21h11a2 2 0 0 0 1.7-2.8L14 9V3M7.5 15h9" /></g></symbol>
+      <symbol id="i-trophy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8M9.5 17h5" /></g></symbol>
+      <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2" /><path d="M3.5 10h17M8 3v4M16 3v4" /></g></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></g></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M4 3.5h4.5l1.5 4.5-2.2 1.3a11 11 0 0 0 5 5l1.3-2.2 4.4 1.5V20a1.5 1.5 0 0 1-1.6 1.5C9.8 21 3 14.2 2.5 5.1A1.5 1.5 0 0 1 4 3.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3.5 6.5l8.5 6.5 8.5-6.5" /></g></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.5" /><circle cx="9" cy="10" r="1.8" /><path d="M21 16l-5-5-9 8.5" /></g></symbol>
+      <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.5 12z" /></symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.7V14h2.7v8z" /></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zm5.5-4.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z" /></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z" /></symbol>
+    </svg>
+
+    <!-- Header: always white -->
+    <header class="site-header" id="top">
+      <div class="header-inner wrap">
+        <a href="index.html" class="logo"><img src="../../../brand/JCEE-logo-cropped.svg" alt="Jubilee Center for Excellence in Education" /></a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main menu">
+          <div class="drawer-head">
+            <img src="../../../brand/JCEE-logo-cropped.svg" alt="" />
+            <button class="round-btn drawer-close" aria-label="Close menu"><svg><use href="#i-close" /></svg></button>
+          </div>
+          <ul class="nav-list">
+            <li class="nav-item has-dropdown">
+              <button class="nav-link" aria-expanded="false" aria-controls="drop-about">
+                Who we are <svg class="chev" aria-hidden="true"><use href="#i-chevron" /></svg>
+              </button>
+              <div class="dropdown" id="drop-about">
+                <div class="dropdown-grid dropdown-grid--two">
+                  <a class="drop-link" href="#">
+                    <span class="ico"><svg><use href="#i-info" /></svg></span>
+                    <span><strong>About JCEE</strong><small>Our mission and story since 1998</small></span>
+                  </a>
+                  <a class="drop-link" href="#">
+                    <span class="ico"><svg><use href="#i-team" /></svg></span>
+                    <span><strong>Our team</strong><small>The people who lead our work</small></span>
+                  </a>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item has-dropdown">
+              <button class="nav-link" aria-expanded="false" aria-controls="drop-work">
+                Our work <svg class="chev" aria-hidden="true"><use href="#i-chevron" /></svg>
+              </button>
+              <div class="dropdown" id="drop-work">
+                <div class="dropdown-grid">
+                  <div class="dropdown-group">
+                    <h3>For schools and teachers</h3>
+                    <a class="drop-link" href="#">
+                      <span class="ico"><svg><use href="#i-board" /></svg></span>
+                      <span><strong>Training programs</strong><small>Courses and workshops for teachers</small></span>
+                    </a>
+                    <a class="drop-link" href="#">
+                      <span class="ico"><svg><use href="#i-check" /></svg></span>
+                      <span><strong>Assessment</strong><small>Tests and evaluation services</small></span>
+                    </a>
+                  </div>
+                  <div class="dropdown-group">
+                    <h3>For students</h3>
+                    <a class="drop-link" href="#">
+                      <span class="ico"><svg><use href="#i-robot" /></svg></span>
+                      <span><strong>First LEGO League</strong><small>A national robotics competition</small></span>
+                    </a>
+                    <a class="drop-link" href="#">
+                      <span class="ico"><svg><use href="#i-car" /></svg></span>
+                      <span><strong>STEM Racing</strong><small>Design model cars and race them</small></span>
+                    </a>
+                  </div>
+                  <div class="dropdown-group">
+                    <h3>Projects</h3>
+                    <a class="drop-link" href="#">
+                      <span class="ico"><svg><use href="#i-cap" /></svg></span>
+                      <span><strong>DAFI</strong><small>University scholarships since 2010</small></span>
+                    </a>
+                    <a class="drop-link" href="#">
+                      <span class="ico"><svg><use href="#i-flask" /></svg></span>
+                      <span><strong>School laboratories</strong><small>Learning labs in schools</small></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#news">News &amp; media</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Resources</a></li>
+          </ul>
+          <div class="drawer-extra">
+            <a class="btn btn-primary" href="#service">Request a service</a>
+            <div class="socials">
+              <a href="tel:+96265238216" aria-label="Phone"><svg><use href="#i-phone" /></svg></a>
+              <a href="mailto:jcee@jubilee.edu.jo" aria-label="Email"><svg><use href="#i-mail" /></svg></a>
+              <a href="https://www.youtube.com/channel/UCytKZjVIiFj_4gwu80GW2Cw" aria-label="YouTube"><svg><use href="#i-youtube" /></svg></a>
+              <a href="https://web.facebook.com/JubileeCenterForExcellenceInEducation/" aria-label="Facebook"><svg><use href="#i-facebook" /></svg></a>
+            </div>
+          </div>
+        </nav>
+
+        <div class="header-actions">
+          <a class="lang-link" href="../ar/index.html" lang="ar" hreflang="ar"><svg><use href="#i-globe" /></svg><span>عربي</span></a>
+          <a class="btn btn-primary header-cta" href="#service" data-magnetic>Request a service</a>
+          <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><svg><use href="#i-menu" /></svg></button>
+        </div>
+      </div>
+      <div class="drawer-backdrop"></div>
+    </header>
+
+    <main>
+      <!-- Hero: headline beside a photo collage -->
+      <section class="hero">
+        <div class="hero-grid wrap">
+          <div>
+            <span class="badge" data-enter>Part of the King Hussein Foundation</span>
+            <h1 data-enter style="--d: 0.1s">Opening doors to excellence for Jordan's students and teachers</h1>
+            <p class="hero-lead" data-enter style="--d: 0.25s">
+              An education centre offering teacher training, assessment services and science competitions for students across the
+              Kingdom.
+              <span class="note">Sample content, to verify</span>
+            </p>
+            <div class="hero-actions" data-enter style="--d: 0.4s">
+              <a class="btn btn-primary" href="#work" data-magnetic>Explore our work <svg class="flip-rtl"><use href="#i-arrow" /></svg></a>
+              <a class="btn btn-soft" href="#service">Request a service</a>
+            </div>
+            <ul class="trust" data-enter style="--d: 0.55s">
+              <li><svg><use href="#i-calendar" /></svg>Working since 1998</li>
+              <li><svg><use href="#i-pin" /></svg>Amman, Jordan</li>
+              <li><svg><use href="#i-board" /></svg>For teachers and students</li>
+            </ul>
+          </div>
+
+          <div class="collage">
+            <figure class="collage-photo" style="--d: 0.3s"><img src="../../../photos/old-site/stem-racing-finish-line.jpg" alt="Two students watch a race result at a STEM Racing event" /></figure>
+            <figure class="collage-photo" style="--d: 0.5s"><img src="../../../photos/old-site/robotics-teams-group.jpg" alt="Group photo of the robotics competition teams" /></figure>
+            <figure class="collage-photo" style="--d: 0.7s"><img src="../../../photos/old-site/workshop-student-soldering.jpg" alt="A trainee works on an electronic circuit in a workshop" /></figure>
+            <div class="collage-dots" aria-hidden="true"></div>
+            <a class="float-card" href="#news">
+              <span class="ico"><svg><use href="#i-trophy" /></svg></span>
+              <span><small>23 November 2024</small><strong>20th National Robotics Championship</strong></span>
+            </a>
+            <span class="note photo-note">Photos from the old site, to be replaced</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Our work: tabs -->
+      <section class="section section-soft" id="work">
+        <div class="wrap">
+          <div class="head head-center" data-reveal>
+            <div>
+              <h2>Our work</h2>
+              <p>Three areas through which we serve schools, teachers and students in Jordan. <span class="note">Sample content, to verify</span></p>
+            </div>
+          </div>
+          <div class="tabs-wrap" data-reveal>
+            <div class="tabs" role="tablist" aria-label="Areas of our work">
+              <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true"><svg><use href="#i-board" /></svg>For schools and teachers</button>
+              <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1"><svg><use href="#i-robot" /></svg>For students</button>
+              <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1"><svg><use href="#i-flask" /></svg>Projects</button>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" data-reveal>
+            <figure class="tab-photo"><img src="../../../photos/old-site/workshop-student-soldering.jpg" alt="A trainee works on an electronic circuit in a workshop" /></figure>
+            <div>
+              <h3>For schools and teachers</h3>
+              <p>Training programs that build the skills of teachers and school leaders, and assessment services that help schools follow learning.</p>
+              <div class="link-cards">
+                <a class="link-card" href="#"><span class="ico"><svg><use href="#i-board" /></svg></span><span><strong>Training programs</strong><small>Courses and workshops for teachers and school leaders</small></span><svg class="flip-rtl"><use href="#i-arrow" /></svg></a>
+                <a class="link-card" href="#"><span class="ico"><svg><use href="#i-check" /></svg></span><span><strong>Assessment</strong><small>Tests and evaluation services for schools</small></span><svg class="flip-rtl"><use href="#i-arrow" /></svg></a>
+              </div>
+            </div>
+          </div>
+          <div class="tab-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+            <figure class="tab-photo"><img src="../../../photos/old-site/robotics-competition-tables.jpg" alt="Student teams around robotics competition tables" /></figure>
+            <div>
+              <h3>For students</h3>
+              <p>National robotics and science competitions where students learn teamwork and engineering thinking.</p>
+              <div class="link-cards">
+                <a class="link-card" href="#"><span class="ico"><svg><use href="#i-robot" /></svg></span><span><strong>First LEGO League</strong><small>A national robotics competition for school teams</small></span><svg class="flip-rtl"><use href="#i-arrow" /></svg></a>
+                <a class="link-card" href="#"><span class="ico"><svg><use href="#i-car" /></svg></span><span><strong>STEM Racing</strong><small>Students design model cars and race them</small></span><svg class="flip-rtl"><use href="#i-arrow" /></svg></a>
+              </div>
+            </div>
+          </div>
+          <div class="tab-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+            <figure class="tab-photo"><img src="../../../photos/old-site/robotics-students-building.jpg" alt="Students prepare their robots before the competition" /></figure>
+            <div>
+              <h3>Projects</h3>
+              <p>Long term education projects, including university scholarships and learning labs in schools.</p>
+              <div class="link-cards">
+                <a class="link-card" href="#"><span class="ico"><svg><use href="#i-cap" /></svg></span><span><strong>DAFI</strong><small>University scholarships, started in 2010</small></span><svg class="flip-rtl"><use href="#i-arrow" /></svg></a>
+                <a class="link-card" href="#"><span class="ico"><svg><use href="#i-flask" /></svg></span><span><strong>School laboratories</strong><small>Learning labs set up in schools</small></span><svg class="flip-rtl"><use href="#i-arrow" /></svg></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Milestones -->
+      <section class="section" id="milestones">
+        <div class="wrap">
+          <div class="head" data-reveal>
+            <div>
+              <h2>Milestones</h2>
+              <p>Key dates in the work of the centre.</p>
+            </div>
+          </div>
+          <ol class="timeline" data-reveal-group>
+            <li class="milestone"><span class="milestone-dot"><svg><use href="#i-flag" /></svg></span><time>1998</time><p>The Jubilee Center for Excellence in Education is founded</p></li>
+            <li class="milestone"><span class="milestone-dot"><svg><use href="#i-cap" /></svg></span><time>2010</time><p>The DAFI project starts</p></li>
+            <li class="milestone"><span class="milestone-dot"><svg><use href="#i-robot" /></svg></span><time>Mar 2023</time><p>18th National Robotics Competition</p></li>
+            <li class="milestone"><span class="milestone-dot"><svg><use href="#i-board" /></svg></span><time>Aug 2023</time><p>Summer training programme</p></li>
+            <li class="milestone"><span class="milestone-dot"><svg><use href="#i-trophy" /></svg></span><time>2024</time><p>20th National Robotics Championship</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- News with filters -->
+      <section class="section section-soft" id="news">
+        <div class="wrap">
+          <div class="head" data-reveal>
+            <div>
+              <h2>News and events</h2>
+              <p><span class="note">Old news shown as an example only, to be replaced with recent news</span></p>
+            </div>
+            <div class="filters" role="group" aria-label="Filter news">
+              <button class="filter" data-filter="all" aria-pressed="true">All</button>
+              <button class="filter" data-filter="competitions" aria-pressed="false">Competitions</button>
+              <button class="filter" data-filter="training" aria-pressed="false">Training</button>
+            </div>
+          </div>
+          <div class="news-grid" data-reveal-group>
+            <article class="news-card" data-category="competitions">
+              <a href="#">
+                <figure class="mask-reveal"><img src="../../../photos/old-site/robotics-champions-award.jpg" alt="Winning teams hold trophies and flags at the award ceremony" /><span class="tag">Competitions</span></figure>
+                <div class="news-body">
+                  <time>23 November 2024</time>
+                  <h3>20th National Robotics Championship</h3>
+                  <p>Held at the Jubilee Institute in Amman.</p>
+                  <span class="arrow-link">Read more <svg class="flip-rtl"><use href="#i-arrow" /></svg></span>
+                </div>
+              </a>
+            </article>
+            <article class="news-card" data-category="training">
+              <a href="#">
+                <figure class="mask-reveal"><img src="../../../photos/old-site/workshop-robot-wiring.jpg" alt="Hands wiring an education robot" /><span class="tag">Training</span></figure>
+                <div class="news-body">
+                  <time>5 August 2023</time>
+                  <h3>Summer training programme 2023</h3>
+                  <p>A summer training programme from 5 to 10 August 2023.</p>
+                  <span class="arrow-link">Read more <svg class="flip-rtl"><use href="#i-arrow" /></svg></span>
+                </div>
+              </a>
+            </article>
+            <article class="news-card" data-category="competitions">
+              <a href="#">
+                <figure class="mask-reveal"><img src="../../../photos/old-site/robotics-students-at-table.jpg" alt="Two students run their robot on the competition table" /><span class="tag">Competitions</span></figure>
+                <div class="news-body">
+                  <time>4 March 2023</time>
+                  <h3>18th National Robotics Competition</h3>
+                  <p>The First LEGO League competition on 4 and 5 March 2023.</p>
+                  <span class="arrow-link">Read more <svg class="flip-rtl"><use href="#i-arrow" /></svg></span>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Media -->
+      <section class="section" id="media">
+        <div class="wrap">
+          <div class="head" data-reveal>
+            <div>
+              <h2>Media centre</h2>
+              <p>Photos and videos from our competitions and programs. <span class="note">Photos from the old site, to be replaced</span></p>
+            </div>
+            <a class="arrow-link" href="#">All photos <svg class="flip-rtl"><use href="#i-arrow" /></svg></a>
+          </div>
+          <div class="media-grid" data-reveal>
+            <a class="video-card mask-reveal" href="https://www.youtube.com/channel/UCytKZjVIiFj_4gwu80GW2Cw">
+              <img src="../../../photos/old-site/robotics-competition-tables.jpg" alt="" />
+              <span class="video-play"><svg><use href="#i-play" /></svg></span>
+              <span class="video-text"><strong>Watch our YouTube channel</strong><span>Videos of our competitions and programs in one place</span></span>
+            </a>
+            <button class="photo-btn"><img src="../../../photos/old-site/robotics-group-photo-hall.jpg" alt="Group photo of the participants in the hall" /></button>
+            <button class="photo-btn"><img src="../../../photos/old-site/stem-racing-track-group.jpg" alt="Students and teachers around the STEM Racing track" /></button>
+            <button class="photo-btn"><img src="../../../photos/old-site/robotics-students-building.jpg" alt="Students prepare their robots before the competition" /></button>
+            <button class="photo-btn"><img src="../../../photos/old-site/robotics-champions-award.jpg" alt="Winning teams hold trophies and flags" /></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Partners -->
+      <section class="section section-soft">
+        <div class="wrap">
+          <div class="head head-center" data-reveal>
+            <div>
+              <h2>Our partners</h2>
+              <p>We work with local and international organisations to support education in Jordan. <span class="note">Current partner list to be provided by JCEE</span></p>
+            </div>
+          </div>
+          <div class="partner-strip" data-reveal>
+            <button class="round-btn strip-btn" data-strip="prev" aria-label="Previous partners"><svg class="flip-rtl" style="rotate: 180deg"><use href="#i-arrow" /></svg></button>
+            <div class="partner-track">
+              <div class="partner"><img src="../assets/partner-logo.svg" alt="" /><span>Partner logo</span></div>
+              <div class="partner"><img src="../assets/partner-logo.svg" alt="" /><span>Partner logo</span></div>
+              <div class="partner"><img src="../assets/partner-logo.svg" alt="" /><span>Partner logo</span></div>
+              <div class="partner"><img src="../assets/partner-logo.svg" alt="" /><span>Partner logo</span></div>
+              <div class="partner"><img src="../assets/partner-logo.svg" alt="" /><span>Partner logo</span></div>
+              <div class="partner"><img src="../assets/partner-logo.svg" alt="" /><span>Partner logo</span></div>
+            </div>
+            <button class="round-btn strip-btn" data-strip="next" aria-label="Next partners"><svg class="flip-rtl"><use href="#i-arrow" /></svg></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Service request -->
+      <section class="section" id="service">
+        <div class="wrap">
+          <div class="service-card" data-reveal>
+            <div>
+              <h2>Does your school need an education service?</h2>
+              <p>Three simple steps, and our team takes care of the rest.</p>
+              <ol class="steps">
+                <li>Choose the service you need</li>
+                <li>Tell us about your school</li>
+                <li>Our team contacts you to arrange the details</li>
+              </ol>
+              <span class="note">List of services to be confirmed</span>
+            </div>
+            <form class="mini-form">
+              <div class="field">
+                <span class="field-label" id="service-label">Service</span>
+                <div class="select" data-select>
+                  <button class="select-button" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="service-label">
+                    <span class="ico" data-select-icon><svg><use href="#i-board" /></svg></span>
+                    <span class="select-value" data-select-value data-no-edit>Training programs</span>
+                    <svg class="chev" aria-hidden="true"><use href="#i-chevron" /></svg>
+                  </button>
+                  <ul class="select-list" role="listbox" aria-labelledby="service-label" tabindex="-1">
+                    <li class="select-option" role="option" aria-selected="true"><span class="ico"><svg><use href="#i-board" /></svg></span><span><strong>Training programs</strong><small>Courses and workshops for teachers</small></span></li>
+                    <li class="select-option" role="option" aria-selected="false"><span class="ico"><svg><use href="#i-check" /></svg></span><span><strong>Assessment</strong><small>Tests and evaluation services</small></span></li>
+                    <li class="select-option" role="option" aria-selected="false"><span class="ico"><svg><use href="#i-robot" /></svg></span><span><strong>Student competitions</strong><small>National robotics and science competitions</small></span></li>
+                    <li class="select-option" role="option" aria-selected="false"><span class="ico"><svg><use href="#i-flask" /></svg></span><span><strong>School laboratories</strong><small>Learning labs in schools</small></span></li>
+                  </ul>
+                  <input type="hidden" name="service" value="Training programs" />
+                </div>
+              </div>
+              <label>
+                School name
+                <input type="text" placeholder="For example: Al Amal Basic School" />
+              </label>
+              <button class="btn btn-primary" type="submit" data-magnetic>Send request</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-grid wrap">
+        <div>
+          <a href="#top" class="footer-logo"><img src="../../../brand/JCEE-logo-cropped.svg" alt="Jubilee Center for Excellence in Education" /></a>
+          <p class="footer-about">Jubilee Center for Excellence in Education, part of the King Hussein Foundation. Working since 1998.</p>
+          <div class="socials">
+            <a href="https://www.youtube.com/channel/UCytKZjVIiFj_4gwu80GW2Cw" aria-label="YouTube"><svg><use href="#i-youtube" /></svg></a>
+            <a href="https://web.facebook.com/JubileeCenterForExcellenceInEducation/" aria-label="Facebook"><svg><use href="#i-facebook" /></svg></a>
+            <a href="https://www.instagram.com/jcee.khf/" aria-label="Instagram"><svg><use href="#i-instagram" /></svg></a>
+            <a href="https://twitter.com/JCEE_KHF" aria-label="X"><svg><use href="#i-x" /></svg></a>
+          </div>
+          <p><span class="note">Social links taken from the old site, to verify</span></p>
+        </div>
+        <div>
+          <h3>Who we are</h3>
+          <ul>
+            <li><a href="#">About JCEE</a></li>
+            <li><a href="#">Our team</a></li>
+            <li><a href="#news">News &amp; media</a></li>
+            <li><a href="#">Resources</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Our work</h3>
+          <ul>
+            <li><a href="#">Training programs</a></li>
+            <li><a href="#">Assessment</a></li>
+            <li><a href="#">First LEGO League</a></li>
+            <li><a href="#">STEM Racing</a></li>
+            <li><a href="#">DAFI</a></li>
+            <li><a href="#">School laboratories</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact us</h3>
+          <ul class="contact-list">
+            <li><svg><use href="#i-phone" /></svg><a href="tel:+96265238216">+962 6 523 8216</a></li>
+            <li><svg><use href="#i-mail" /></svg><a href="mailto:jcee@jubilee.edu.jo">jcee@jubilee.edu.jo</a></li>
+            <li><svg><use href="#i-pin" /></svg>Amman, Jordan</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="wrap">
+          <span>© 2026 Jubilee Center for Excellence in Education. All rights reserved.</span>
+          <a class="arrow-link to-top" href="#top">Back to top <svg><use href="#i-arrow" /></svg></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Photo viewer -->
+    <dialog class="lightbox" aria-label="Photo viewer">
+      <img alt="" />
+      <p class="lightbox-caption"></p>
+      <button class="round-btn lb-close" data-lightbox="close" aria-label="Close"><svg><use href="#i-close" /></svg></button>
+      <button class="round-btn lb-prev is-prev flip-rtl" data-lightbox="prev" aria-label="Previous photo"><svg><use href="#i-arrow" /></svg></button>
+      <button class="round-btn lb-next flip-rtl" data-lightbox="next" aria-label="Next photo"><svg><use href="#i-arrow" /></svg></button>
+    </dialog>
+
+    <div class="toast" role="status">This is a preview only, nothing was sent.</div>
+    <button class="notes-switch" data-hide="Hide review notes" data-show="Show review notes">Hide review notes</button>
+    <script src="../assets/style2.js"></script>
+    <script src="../../editor/editor.js"></script>
+  </body>
+</html>
