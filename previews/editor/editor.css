@@ -430,6 +430,13 @@ body.ed-note-mode .ed-hint {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(46px, 1fr));
   gap: 6px;
+  /* Many icons: the grid scrolls inside the box, so the box never grows past the screen */
+  max-height: min(46vh, 330px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding: 2px;
+  margin: -2px;
 }
 .ed-icon-choice {
   display: grid;
