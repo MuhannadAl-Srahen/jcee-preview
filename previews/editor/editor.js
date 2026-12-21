@@ -1601,10 +1601,13 @@
     const step1 = button(`1. ${T.sendStep1}`, 'file', async () => {
       const data = await buildFile();
       const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
-      const link = make('a', { href: URL.createObjectURL(blob), download: fileName() });
-      document.body.append(link);
+      const url = URL.createObjectURL(blob);
+      const link = make('a', { href: url, download: fileName() });
+      // Inside the edit mode's own box, so the click guard for page links lets this download through
+      ui.append(link);
       link.click();
       link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 60000);
       savedAs.hidden = false;
       step1.classList.add('is-done-step');
       step2.disabled = false;
