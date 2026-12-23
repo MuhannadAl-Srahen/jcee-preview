@@ -96,7 +96,14 @@
       sendTitle: 'أرسل التعديلات إلى مهند',
       sendIntro: (n) => `لديك ${n} تعديلاً جاهزاً للإرسال. خطوتان فقط:`,
       sendStep1: 'احفظ ملف التعديلات',
-      sendStep1Done: 'حُفظ الملف في مجلد التنزيلات باسم:',
+      sendStep1Done: 'تجد الملف في مجلد التنزيلات باسم:',
+      sendPreparing: 'نجهّز الملف...',
+      sendFailed: 'تعذّر تجهيز الملف. أغلق هذه النافذة وحاول مرة أخرى.',
+      noFile: 'لم تجد الملف؟ شارك الملف أو انسخ التعديلات والصقها في رسالة البريد.',
+      noFileCopyOnly: 'لم تجد الملف؟ انسخ التعديلات والصقها في رسالة البريد.',
+      shareFile: 'شارك الملف',
+      copyChanges: 'انسخ التعديلات',
+      changesCopied: 'نُسخت التعديلات. الصقها في رسالة البريد.',
       sendStep2: 'افتح رسالة البريد',
       sendStep2Hint: 'ستفتح رسالة جاهزة إلى مهند. أرفق فيها الملف الذي حفظته، ثم اضغط «إرسال».',
       noMail: 'لم تفتح رسالة؟ أرسل الملف إلى هذا العنوان من بريدك:',
@@ -206,7 +213,14 @@
       sendTitle: 'Send your changes to Muhannad',
       sendIntro: (n) => `You have ${n} changes ready to send. Just two steps:`,
       sendStep1: 'Save the changes file',
-      sendStep1Done: 'The file is saved in your Downloads folder as:',
+      sendStep1Done: 'You can find the file in your Downloads folder as:',
+      sendPreparing: 'Getting the file ready...',
+      sendFailed: 'The file could not be made. Close this box and try again.',
+      noFile: 'Can’t find the file? Share the file, or copy the changes and paste them into the email.',
+      noFileCopyOnly: 'Can’t find the file? Copy the changes and paste them into the email.',
+      shareFile: 'Share the file',
+      copyChanges: 'Copy the changes',
+      changesCopied: 'Changes copied. Paste them into the email.',
       sendStep2: 'Open the email',
       sendStep2Hint: 'An email to Muhannad opens, ready to go. Attach the file you just saved, then press Send.',
       noMail: 'No email opened? Send the file to this address from your email:',
@@ -1591,6 +1605,7 @@
   }
   const totalChanges = () => entries().length + load(LANG === 'ar' ? 'en' : 'ar').summary.length;
 
+  let sendUrl = null;
   function openSend() {
     const total = totalChanges();
     if (!total) {
@@ -1598,20 +1613,68 @@
       return;
     }
     const savedAs = make('div', { class: 'ed-file-done', hidden: true }, [make('span', { text: T.sendStep1Done }), make('b', { class: 'ed-filename' }, [icon(ICONS.file), make('span', { text: fileName() })])]);
-    const step1 = button(`1. ${T.sendStep1}`, 'file', async () => {
-      const data = await buildFile();
-      const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const link = make('a', { href: url, download: fileName() });
-      // Inside the edit mode's own box, so the click guard for page links lets this download through
-      ui.append(link);
-      link.click();
-      link.remove();
-      setTimeout(() => URL.revokeObjectURL(url), 60000);
+    // Step 1 is a real download link, made ready before the click. Building the file takes a moment,
+    // and a download started after that wait (not by the click itself) is blocked by some browsers.
+    let json = '';
+    let file = null;
+    const step1Label = make('span', { text: T.sendPreparing });
+    const fileDone = () => {
       savedAs.hidden = false;
       step1.classList.add('is-done-step');
       step2.disabled = false;
-    }, 'is-primary is-big');
+    };
+    const step1 = make('a', { class: 'ed-btn is-primary is-big is-waiting', role: 'button', tabindex: '0', 'aria-disabled': 'true', download: fileName(), onclick: (event) => {
+      if (!json) {
+        event.preventDefault();
+        return;
+      }
+      fileDone();
+    } }, [icon(ICONS.file), step1Label]);
+    const shareButton = button(T.shareFile, 'send', async () => {
+      try {
+        await navigator.share({ files: [file], title: T.mailSubject });
+        step2.disabled = false;
+      } catch {}
+    }, 'is-soft');
+    shareButton.hidden = true;
+    const copyChanges = button(T.copyChanges, 'copy', async () => {
+      try {
+        await navigator.clipboard.writeText(json);
+      } catch {
+        const field = make('textarea', { class: 'ed-offscreen' });
+        field.value = json;
+        document.body.append(field);
+        field.select();
+        document.execCommand('copy');
+        field.remove();
+      }
+      step2.disabled = false;
+      say(T.changesCopied);
+    }, 'is-soft');
+    const noFileText = make('p', { class: 'ed-small', text: T.noFileCopyOnly });
+    const noFile = make('div', { class: 'ed-nofile', hidden: true }, [noFileText, make('div', { class: 'ed-row is-tight' }, [shareButton, copyChanges])]);
+    buildFile()
+      .then((data) => {
+        json = JSON.stringify(data);
+        const blob = new Blob([json], { type: 'application/json' });
+        if (sendUrl) URL.revokeObjectURL(sendUrl);
+        sendUrl = URL.createObjectURL(blob);
+        step1.href = sendUrl;
+        step1.removeAttribute('aria-disabled');
+        step1.classList.remove('is-waiting');
+        step1Label.textContent = `1. ${T.sendStep1}`;
+        try {
+          file = new File([blob], fileName(), { type: 'application/json' });
+          if (navigator.canShare?.({ files: [file] })) {
+            shareButton.hidden = false;
+            noFileText.textContent = T.noFile;
+          }
+        } catch {}
+        noFile.hidden = false;
+      })
+      .catch(() => {
+        step1Label.textContent = T.sendFailed;
+      });
     const step2 = button(`2. ${T.sendStep2}`, 'mail', () => {
       const body = T.mailBody(T.countsLine(counts()));
       window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(T.mailSubject)}&body=${encodeURIComponent(body)}`;
@@ -1631,7 +1694,7 @@
     }, 'is-plain');
     openModal(T.sendTitle, [
       make('p', { class: 'ed-lead', text: T.sendIntro(total) }),
-      make('div', { class: 'ed-sendstep' }, [step1, savedAs]),
+      make('div', { class: 'ed-sendstep' }, [step1, savedAs, noFile]),
       make('div', { class: 'ed-sendstep' }, [step2, make('p', { class: 'ed-small', text: T.sendStep2Hint })]),
       make('div', { class: 'ed-nomail' }, [make('p', { class: 'ed-small', text: T.noMail }), make('div', { class: 'ed-row is-tight' }, [make('b', { class: 'ed-email ltr', dir: 'ltr', text: EMAIL }), copyButton])]),
     ]);

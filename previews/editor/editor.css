@@ -928,6 +928,36 @@ body:not(.ed-on) .ed-pins {
   direction: ltr;
   box-shadow: 0 0 0 1px #e2ebf0;
 }
+.ed-sendstep a.ed-btn {
+  text-decoration: none;
+}
+.ed-sendstep .ed-btn.is-waiting {
+  opacity: 0.6;
+  cursor: progress;
+}
+.ed-sendstep .ed-btn.is-waiting:active {
+  transform: none;
+}
+.ed-nofile {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e2ebf0;
+}
+.ed-nofile .ed-btn {
+  width: auto;
+}
+.ed-nofile[hidden],
+.ed-btn[hidden] {
+  display: none;
+}
+.ed-offscreen {
+  position: fixed;
+  top: 0;
+  left: -9999px;
+  opacity: 0;
+}
 .ed-nomail {
   margin-top: 16px;
 }
